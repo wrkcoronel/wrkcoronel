@@ -1,6 +1,6 @@
 ## Dados e cloud
 
-- [tsv-to-bi-multicloud](https://github.com/wrkcoronel/tsv-to-bi-multicloud): qual nuvem sai mais barata? O mesmo pipeline de dados em GCP, Azure, AWS e local
+- [tsv-to-bi-multicloud](https://github.com/wrkcoronel/tsv-to-bi-multicloud) · [site](https://wrkcoronel.github.io/tsv-to-bi-multicloud/): qual nuvem sai mais barata? O mesmo pipeline de dados em GCP, Azure, AWS e local
 - [radar-de-ativos](https://github.com/wrkcoronel/radar-de-ativos) · [site](https://wrkcoronel.github.io/radar-de-ativos/): Selic, BOVA11, IVVB11, VOO, QQQ e dólar num painel só
 
 ## Bot Discord
