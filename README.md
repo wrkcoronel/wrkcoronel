@@ -1,7 +1,7 @@
 ## Dados e cloud
 
-- [risco-credito-soja-mt](https://github.com/wrkcoronel/risco-credito-soja-mt) · [site](https://wrkcoronel.github.io/risco-credito-soja-mt/): se a soja cair 25%, quanto uma cooperativa perde em crédito? Carteira fictícia, dados públicos · Python
-- [skills](https://github.com/wrkcoronel/skills): instruções para IA criar e revisar gráficos, com base em Wilke e Storytelling with Data · Markdown
+- [risco-credito-soja-mt](https://github.com/wrkcoronel/risco-credito-soja-mt) · [site](https://wrkcoronel.github.io/risco-credito-soja-mt/): se a soja cair 25%, quanto uma cooperativa perde em crédito? Carteira fictícia, dados públicos
+- [skills](https://github.com/wrkcoronel/skills): instruções para IA criar e revisar gráficos, com base em Wilke e Storytelling with Data
 
 ## Outros
 
