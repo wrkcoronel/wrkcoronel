@@ -5,9 +5,10 @@
 
 ## Apps que eu fiz e uso
 
-<p>
+<p align="center">
   <a href="https://github.com/wrkcoronel/overdraw"><img src="img/overdraw.png" width="49%" alt="Overdraw: aperte F8 e desenhe por cima de qualquer tela"></a>
   <a href="https://github.com/wrkcoronel/playcut"><img src="img/playcut.png" width="49%" alt="Playcut: corte e junte vídeos sem complicação"></a>
+  <br><sub><i>desenhos feitos à mão, com carinho, por hanjia</i> 🌷</sub>
 </p>
 
 ## Outros
